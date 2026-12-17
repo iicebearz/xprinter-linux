@@ -1,0 +1,10 @@
+[Desktop Entry]
+Name=Xprinter Linux
+Comment=Manajer Printer Thermal Xprinter (TSPL / Bluetooth / TCP)
+Exec=__EXEC__
+Icon=printer
+Terminal=false
+StartupNotify=true
+Type=Application
+Categories=Utility;Printing;GTK;
+MimeType=application/pdf;image/png;image/jpeg;image/webp;
